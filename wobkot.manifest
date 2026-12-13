@@ -5,13 +5,13 @@ style.css
 goldhen_2.4b18.14.bin
 index.html
 logo.png
-wobkot/kernel.js
-wobkot/main.js
-wobkot/misc.js
-wobkot/userland.js
-wobkot/worker.js
-wobkot/ps4/afterglow.js
-wobkot/ps4/impl.js
+src/kernel.js
+src/main.js
+src/misc.js
+src/userland.js
+src/worker.js
+src/ps4/afterglow.js
+src/ps4/impl.js
 
 NETWORK:
 *
