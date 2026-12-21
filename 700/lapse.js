@@ -1865,7 +1865,7 @@ function runPayload(path) {
 
 kexploit().then(() => {
 	setTimeout(() => {
-		runPayload("./goldhen_2.4b18.14.bin");
+		runPayload("GoldHEN_v2.4b19.2.bin");
 		msgs.innerHTML ='<span style="color: #10e610;">GoldHEN Berhasil Dimuat ...</span>';
 	},500);
 }).catch(() => {
